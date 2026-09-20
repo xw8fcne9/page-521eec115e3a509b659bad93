@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xbnxi.cn/sitemap.xml
